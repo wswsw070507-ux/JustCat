@@ -1,0 +1,5 @@
+PySide6>=6.8
+psutil>=5.9
+numpy>=1.26
+pillow>=10
+nvidia-ml-py>=12
